@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Personalizados Merche</title>
+    <style>
+        :root {
+            --verde: #4a8d8b;
+            --amarillo: #d9a441;
+            --coral: #e88d72;
+            --crema: #f9f7f2;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background-color: var(--crema);
+            color: #333;
+        }
+
+        header {
+            background: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 5px solid var(--verde);
+        }
+
+        .titulo-logo {
+            font-size: 2.5rem;
+            color: var(--verde);
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .seccion-titulo {
+            color: var(--verde);
+            border-left: 5px solid var(--coral);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            margin-top: 40px;
+        }
+
+        /* GRID DE PRODUCTOS */
+        .grid-productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .producto-item {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .producto-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .btn-consultar {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: var(--verde);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        /* SECCIÓN RESEÑAS */
+        .grid-resenas {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .resena-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--amarillo);
+        }
+
+        .estrellas { color: #FFD700; margin-bottom: 10px; font-size: 1.2rem; }
+        .cliente-nombre { font-weight: bold; display: block; margin-top: 10px; color: var(--verde); }
+
+        /* FORMULARIO PRESUPUESTO */
+        .presupuesto-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            margin-top: 40px;
+        }
+
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; color: var(--verde); }
+        input, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; }
+
+        .btn-enviar {
+            background-color: var(--coral);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        /* MAPA E INFO */
+        .info-box {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .horario-tag {
+            background-color: #fffcf5;
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: 1px solid var(--amarillo);
+            display: inline-block;
+            margin: 15px 0;
+        }
+
+        .mapa-iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+
+        /* FOOTER */
+        footer {
+            background: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+            border-top: 1px solid #ddd;
+        }
+
+        .social-links { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
+        .social-btn { text-decoration: none; color: white; padding: 10px 15px; border-radius: 8px; font-weight: bold; font-size: 0.8rem; }
+        .fb { background-color: #1877F2; }
+        .ig { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
+        .vt { background-color: #00c0b5; }
+        .wp { background-color: #37cebc; }
+
+        .ws-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25d366;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="titulo-logo">Personalizados Merche</div>
+    <p>Avenida Andalucía 44 BAJO, Alcaudete • WhatsApp: 609 919 047</p>
+</header>
+
+<div class="container">
+    
+    <h2 class="seccion-titulo">Tazas y Accesorios</h2>
+    <div class="grid-productos">
+        <div class="producto-item">
+            <img src="https://i.postimg.cc/027zQ3Kb/Whats-App-Image-2026-01-09-at-12-04-03.jpg" alt="Tazas">
+            <h4>Tazas Personalizadas</h4>
+            <a href="https://wa.me/34609919047" class="btn-consultar">Consultar</a>
+        </div>
+        <div class="producto-item">
+            <img src="https://i.postimg.cc/m27PDq1P/Whats-App-Image-2026-01-09-at-12-03-26.jpg" alt="Accesorios">
+            <h4>Accesorios Únicos</h4>
+            <a href="https://wa.me/34609919047" class="btn-consultar">Consultar</a>
+        </div>
+    </div>
+
+    <h2 class="seccion-titulo">Opiniones de clientes</h2>
+    <div class="grid-resenas">
+        <div class="resena-card">
+            <div class="estrellas">★★★★★</div>
+            <p>"Encantada con el trato y el resultado. Las tazas para el bautizo quedaron preciosas. ¡Muy recomendable!"</p>
+            <span class="cliente-nombre">- María García</span>
+        </div>
+        <div class="resena-card">
+            <div class="estrellas">★★★★★</div>
+            <p>"Rapidez y calidad excelente. Le pedí unos llaveros personalizados y han gustado a todo el mundo."</p>
+            <span class="cliente-nombre">- Juan Pedro R.</span>
+        </div>
+        <div class="resena-card">
+            <div class="estrellas">★★★★★</div>
+            <p>"Merche es súper detallista. Da gusto comprar en comercios locales con tanta dedicación."</p>
+            <span class="cliente-nombre">- Carmen López</span>
+        </div>
+    </div>
+
+    <div class="presupuesto-box">
+        <h2 style="color: var(--coral); text-align: center;">📝 Pide tu Presupuesto</h2>
+        <div class="form-group">
+            <label>Tu E-mail (opcional)</label>
+            <input type="email" id="user_email" placeholder="ejemplo@correo.com">
+        </div>
+        <div class="form-group">
+            <label>¿Qué producto necesitas?</label>
+            <input type="text" id="prod_nombre" placeholder="Ej: 20 tazas personalizadas">
+        </div>
+        <div class="form-group">
+            <label>Detalles del pedido</label>
+            <textarea id="prod_detalles" rows="3" placeholder="Colores, cantidad, fecha..."></textarea>
+        </div>
+        <button onclick="enviarPresupuesto()" class="btn-enviar">Enviar Solicitud por WhatsApp</button>
+    </div>
+
+    <div class="info-box">
+        <h2 style="color: var(--verde); margin-top: 0;">📍 Ubicación y Horario</h2>
+        <p>Avenida Andalucía 44 BAJO, Alcaudete (Jaén)</p>
+        
+        <div class="horario-tag">
+            <strong>🕒 Horario de atención:</strong><br>
+            9:30 a 13:45 | 17:00 a 20:00
+        </div>
+
+        <iframe 
+            class="mapa-iframe"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3158.26123456789!2d-4.083333!3d37.583333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6dc00000000000%3A0x0!2zQXZlbmlkYSBBbmRhbHVjw61hIDQ0LCBBbGNhdWRldGU!5e0!3m2!1ses!2ses!4v1234567890" 
+            allowfullscreen="" loading="lazy">
+        </iframe>
+    </div>
+
+</div>
+
+<a href="https://wa.me/34609919047" class="ws-float">WhatsApp 💬</a>
+
+<footer>
+    <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=61586087079283" target="_blank" class="social-btn fb">Facebook</a>
+        <a href="https://www.instagram.com/personalizadosmerche1" target="_blank" class="social-btn ig">Instagram</a>
+        <a href="https://www.vinted.es/member/3127352721" target="_blank" class="social-btn vt">Vinted</a>
+        <a href="https://es.wallapop.com/app/user/mercedesp-609919047" target="_blank" class="social-btn wp">Wallapop</a>
+    </div>
+    <p style="margin-top: 20px; font-size: 0.9rem; color: #777;">&copy; 2026 Personalizados Merche</p>
+</footer>
+
+<script>
+    function enviarPresupuesto() {
+        const email = document.getElementById('user_email').value || "No facilitado";
+        const producto = document.getElementById('prod_nombre').value;
+        const detalles = document.getElementById('prod_detalles').value;
+        const mensaje = `Hola Merche! Quiero un presupuesto:%0A*Email:* ${email}%0A*Producto:* ${producto}%0A*Detalles:* ${detalles}`;
+        window.open(`https://wa.me/34609919047?text=${mensaje}`, '_blank');
+    }
+</script>
+
+</body>
+</html>
